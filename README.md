@@ -1,6 +1,12 @@
-# Healthcare Risk Prediction
+# Healthcare Risk Prediction System
 
-A machine learning-powered healthcare analytics platform that predicts cardiovascular disease and diabetes risk using patient health indicators.
+A Machine Learning-powered healthcare analytics platform that predicts:
+
+- Cardiovascular Disease Risk
+- Diabetes Risk
+- Overall Health Risk Assessment
+
+Built using FastAPI, React, XGBoost, and Scikit-Learn.
 
 ## Features
 
